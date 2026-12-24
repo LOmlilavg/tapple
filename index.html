@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js"></script>
+    <title>Tapple Online</title>
+</head>
+<body>
+    <input type="text" placeholder="Enter letter to start">
+
+<hr>
+
+    <table border="1">
+        <tr>
+            <td class="special">Q</td>
+            <td>W</td>
+            <td>E</td>
+            <td>R</td>
+            <td>T</td>
+            <td class="special">Y</td>
+            <td class="special">U</td>
+            <td>I</td>
+            <td>O</td>
+            <td>P</td>
+        </tr>
+        <tr>
+            <td>A</td>
+            <td>S</td>
+            <td>D</td>
+            <td>F</td>
+            <td>G</td>
+            <td>H</td>
+            <td>J</td>
+            <td>K</td>
+            <td>L</td>
+        </tr>
+        <tr>
+            <td class="special">Z</td>
+            <td class="special">X</td>
+            <td>C</td>
+            <td class="special">V</td>
+            <td>B</td>
+            <td>N</td>
+            <td>M</td>
+        </tr>
+    </table>
+
+<hr>
+
+    <button id="activate">🖐️</button>
+    <audio id="sound" src="./countdown.mp3" preload="auto"></audio>
+
+<hr>
+
+    Key:<br><span class="special">letter that is not in the original game</span>
+        <br><span class="taken">letter that has been used</span>
+        <br><span class="duplicate">letter that has been illegally used (try again!)</span>
+
+<hr>
+
+    <label for="message" ></label>
+    <textarea id="message" name="message" placeholder="Random textbox for rules/point tracking" rows="5" cols="40"></textarea>
+
+    </body>
+</html>

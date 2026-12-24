@@ -1,0 +1,28 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+td {
+    text-align: center;
+    width: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.special {
+    background-color: rgb(100, 80, 10);
+}
+
+.taken {
+    background-color: green;
+}
+
+.duplicate {
+    background-color: red;
+}
+
+#activate {
+    padding: 25px;
+    font-size: 50px;
+}
